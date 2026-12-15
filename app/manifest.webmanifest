@@ -1,0 +1,13 @@
+{
+  "name": "Motion Studio",
+  "short_name": "Motion Studio",
+  "description": "Create motion graphics and voice previews.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d17",
+  "theme_color": "#0a0e19",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
